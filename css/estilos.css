@@ -1,0 +1,278 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.encabezado {
+    background: linear-gradient(#876750, #c4a484);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.logo {}
+
+.menu {}
+
+a {
+    color: brown;
+    text-decoration: none;
+    font-size: 1.6rem;
+
+
+}
+
+a:hover {
+    color: black;
+}
+
+.principal {
+    width: 100%;
+    min-height: 90vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("/img/myriams-fotos-still-life-2366084.jpg");
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 20px
+}
+
+.hero {
+    position: relative;
+    color: antiquewhite;
+    text-align: center;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.hero_titulo2 {
+
+    font-size: 3rem;
+    color: #ffffff;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+    margin-bottom: 20px;
+}
+
+.hero_parrafo {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+
+
+}
+
+.btn-1 {
+    background-color: #ff6600;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border: 1px solid #c4a484;
+    margin: 5px;
+}
+
+.btn-1:hover {
+    background-color: black;
+    color: antiquewhite;
+}
+
+.beneficio {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background: linear-gradient(to bottom, #AEEECA, #94BBE9);
+    width: 100%;
+    padding: 40px 0;
+
+}
+
+.card {
+    background-color: #554023;
+    width: 280px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0.0.0.0.5);
+
+
+}
+
+.card-1 {
+ 
+    background: linear-gradient(135deg, #5d4037, #2e7d32); 
+}
+
+.card-2 {
+    background: linear-gradient(135deg, #5d4037, #ef6c00); 
+}
+
+.card-3 {
+  
+    background: linear-gradient(135deg, #5d4037, #8d6e63); 
+}
+
+
+.card h3 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #f0f0f0;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+.card img {
+    border-radius: 8px;
+    width: 100%;
+    height: 180px;
+    object-fit: cover; 
+}
+
+.productos {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 50px 20px;
+    background: linear-gradient(to bottom, #ffffff, #e0e0e0);
+}
+
+.servicios {
+    background: linear-gradient(135deg, #7c4e0c, #5d4037);
+    width: 280px;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+
+
+
+
+}
+
+.servicios:hover {
+    transform: translatex(-10px);
+    box-shadow: 0 8px 20px rgba(0.0.0.0.5);
+
+
+}
+
+p {
+    text-align: center;
+    color: whitesmoke;
+
+}
+
+.llamado_action {
+    background: linear-gradient(135deg, #ff6600, #4a332d);
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.cta_contenido {
+    text-align: center;
+    max-width: 700px;
+}
+
+.cta_contenido h2 {
+    color: #ffffff;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.cta_contenido p {
+    color: #fdf5e6;
+    font-size: 1.3rem;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+.btn-cta {
+    background-color: #ffffff;
+    color: #ff6600;
+    border: none;
+    padding: 15px 45px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn-cta:hover {
+
+    transform: scale(1.1);
+    background-color: #fdf5e6;
+    color: #e65c00;
+}
+
+footer {
+
+    background-color: black;
+    padding: 20px;
+    color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.redes {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.iconos {
+    display: flex;
+    gap: 20px;
+}
+/*medica query*/
+@media (max-width: 800px) {
+    .beneficio, .productos {
+        flex-direction: column;
+        padding: 30px 10px;
+    }
+
+    .card, .servicios {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    .hero_titulo2 h2 {
+        font-size: 2rem;
+    }
+
+    .cta_contenido h2 {
+        font-size: 1.8rem;
+    }
+}
